@@ -1,0 +1,27 @@
+{
+  "games": [
+    {
+      "id": "PPSA26498",
+      "name": "Grand Theft Auto VI",
+      "platform": "ps5",
+      "title_ids": [
+        "PPSA26498",
+        "PPSA01547"
+      ],
+      "transfer_files": [
+        "*"
+      ]
+    },
+    {
+      "id": "PPSA01547",
+      "name": "Grand Theft Auto VI (alt title id)",
+      "platform": "ps5",
+      "title_ids": [
+        "PPSA01547"
+      ],
+      "transfer_files": [
+        "*"
+      ]
+    }
+  ]
+}

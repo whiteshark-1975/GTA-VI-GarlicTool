@@ -1,0 +1,21 @@
+{
+  "display": {
+    "host_name": "Whiteshark Save Manager",
+    "host_id": ""
+  },
+  "remember_pairing": true,
+  "api": {
+    "host": "127.0.0.1",
+    "port": 8787
+  },
+  "garlic": {
+    "server": "https://garlicsaves.com"
+  },
+  "active": {
+    "game_id": null,
+    "save_id": null,
+    "source_user_id": null,
+    "destination_user_id": null
+  },
+  "catalog_synced": false
+}
